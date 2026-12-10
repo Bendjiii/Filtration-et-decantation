@@ -1,0 +1,6 @@
+{
+  "name": "LaboEau 6e — Décantation et Filtration",
+  "description": "Application interactive pour les élèves de 6ème : comprendre les mélanges homogènes et hétérogènes, la décantation et la filtration appliquées au traitement des eaux usées.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
